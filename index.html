@@ -1,0 +1,864 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Madhu Vardhan | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #07130e;
+            color: white;
+        }
+
+        :root {
+            --green: #00e676;
+            --light-green: #8cffbd;
+            --dark: #07130e;
+            --card: #10231a;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: rgba(7, 19, 14, 0.95);
+            padding: 18px 0;
+        }
+
+        .navbar-brand {
+            color: var(--green) !important;
+            font-size: 25px;
+            font-weight: 800;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 15px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover {
+            color: var(--green) !important;
+        }
+
+        /* HOME SECTION */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background:
+            radial-gradient(circle at top right,
+            #14532d 0%, #07130e 55%);
+            padding: 120px 0 70px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            font-weight: 800;
+        }
+
+        .hero h1 span {
+            color: var(--green);
+        }
+
+        .hero p {
+            color: #b5c9bd;
+            line-height: 1.9;
+            max-width: 550px;
+        }
+
+        .hero-image {
+            width: 290px;
+            height: 290px;
+            border-radius: 50%;
+            border: 5px solid var(--green);
+            background: linear-gradient(135deg,
+            #00e676, #123b27);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto;
+            box-shadow: 0 0 50px #00e67655;
+        }
+
+        .hero-image i {
+            font-size: 120px;
+            color: white;
+        }
+
+        .btn-green {
+            background: linear-gradient(90deg,
+            #00e676, #00b85c);
+            color: #06140c;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-green:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 20px #00e67680;
+            color: #06140c;
+        }
+
+        .social-icons a {
+            color: var(--green);
+            font-size: 25px;
+            margin-right: 18px;
+        }
+
+        /* COMMON SECTION */
+
+        section {
+            padding: 90px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 50px;
+        }
+
+        .section-title span {
+            color: var(--green);
+        }
+
+        /* ABOUT */
+
+        .about-box {
+            background: var(--card);
+            padding: 35px;
+            border-radius: 20px;
+            border-left: 4px solid var(--green);
+            line-height: 1.9;
+            color: #c4d5ca;
+        }
+
+        /* SKILLS */
+
+        .skill-card {
+            background: var(--card);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.3s;
+            height: 100%;
+            border: 1px solid #ffffff10;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--green);
+        }
+
+        .skill-card i {
+            font-size: 40px;
+            color: var(--green);
+            margin-bottom: 15px;
+        }
+
+        .skill-card h5 {
+            font-weight: 600;
+        }
+
+        /* PROJECTS */
+
+        .project-card {
+            background: var(--card);
+            border-radius: 18px;
+            overflow: hidden;
+            transition: 0.3s;
+            height: 100%;
+            border: 1px solid #ffffff10;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px #00e67620;
+        }
+
+        .project-icon {
+            height: 160px;
+            background: linear-gradient(135deg,
+            #00e676, #124d2d);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .project-icon i {
+            font-size: 65px;
+            color: white;
+        }
+
+        .project-content {
+            padding: 25px;
+        }
+
+        .project-content p {
+            color: #a9bdb0;
+        }
+
+        /* EDUCATION */
+
+        .education-box {
+            background: var(--card);
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 4px solid var(--green);
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            background: var(--card);
+            padding: 35px;
+            border-radius: 20px;
+        }
+
+        .form-control {
+            background: #07130e;
+            border: 1px solid #315341;
+            color: white;
+            padding: 13px;
+        }
+
+        .form-control:focus {
+            background: #07130e;
+            color: white;
+            border-color: var(--green);
+            box-shadow: 0 0 10px #00e67630;
+        }
+
+        .form-control::placeholder {
+            color: #92a69a;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #030a06;
+            padding: 25px;
+            text-align: center;
+            color: #a9bdb0;
+        }
+
+        footer span {
+            color: var(--green);
+        }
+
+        @media(max-width: 768px) {
+
+            .hero {
+                text-align: center;
+            }
+
+            .hero p {
+                margin: auto auto 25px;
+            }
+
+            .hero-image {
+                width: 220px;
+                height: 220px;
+                margin-top: 45px;
+            }
+
+            .hero-image i {
+                font-size: 90px;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            Madhu<span style="color:white;">.</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h5 style="color:#00e676;">
+                    WELCOME TO MY PORTFOLIO
+                </h5>
+
+                <h1>
+                    Hi, I'm <span>Madhu Vardhan</span>
+                </h1>
+
+                <h3 class="mt-3">
+                    Aspiring Software Developer
+                </h3>
+
+                <p class="mt-4">
+                    I am a passionate student interested in
+                    software development and modern web technologies.
+                    I love learning new skills and building creative
+                    digital experiences.
+                </p>
+
+                <div class="mt-4">
+
+                    <a href="#projects" class="btn btn-green me-3">
+                        View My Work
+                    </a>
+
+                    <a href="#contact"
+                       class="btn btn-outline-success rounded-pill px-4 py-2">
+                        Contact Me
+                    </a>
+
+                </div>
+
+                <div class="social-icons mt-4">
+
+                    <a href="https://github.com/" target="_blank">
+                        <i class="bi bi-github"></i>
+                    </a>
+
+                    <a href="https://linkedin.com/" target="_blank">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="mailto:your-email@example.com">
+                        <i class="bi bi-envelope-fill"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <div class="hero-image">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-9">
+
+                <div class="about-box">
+
+                    <h3 style="color:#00e676;">
+                        Hello! I'm Madhu Vardhan
+                    </h3>
+
+                    <p class="mt-3">
+                        I am an aspiring software developer with
+                        an interest in programming, web development,
+                        and technology.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled software
+                        developer by improving my technical knowledge,
+                        learning new technologies, and creating
+                        useful real-world projects.
+                    </p>
+
+                    <p class="mb-0">
+                        I believe in continuous learning,
+                        creativity, and problem-solving.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills" style="background:#0b1c13;">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My <span>Skills</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-filetype-html"></i>
+                    <h5>HTML</h5>
+                    <p class="text-secondary mb-0">
+                        Web Structure
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-filetype-css"></i>
+                    <h5>CSS</h5>
+                    <p class="text-secondary mb-0">
+                        Web Styling
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-bootstrap"></i>
+                    <h5>Bootstrap</h5>
+                    <p class="text-secondary mb-0">
+                        Responsive Design
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-filetype-js"></i>
+                    <h5>JavaScript</h5>
+                    <p class="text-secondary mb-0">
+                        Programming
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-code-slash"></i>
+                    <h5>Python</h5>
+                    <p class="text-secondary mb-0">
+                        Programming
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="skill-card">
+                    <i class="bi bi-github"></i>
+                    <h5>GitHub</h5>
+                    <p class="text-secondary mb-0">
+                        Version Control
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My <span>Projects</span>
+        </h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        <i class="bi bi-airplane"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h4>Travel Planner</h4>
+
+                        <p>
+                            A smart travel planning website that
+                            helps users explore destinations and
+                            organize their trips.
+                        </p>
+
+                        <span class="badge bg-success">
+                            HTML
+                        </span>
+
+                        <span class="badge bg-success">
+                            CSS
+                        </span>
+
+                        <span class="badge bg-success">
+                            Bootstrap
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        <i class="bi bi-chat-dots"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h4>Campus Buddy</h4>
+
+                        <p>
+                            A simple chatbot that helps college
+                            students with programming information,
+                            projects, and learning resources.
+                        </p>
+
+                        <span class="badge bg-success">
+                            HTML
+                        </span>
+
+                        <span class="badge bg-success">
+                            CSS
+                        </span>
+
+                        <span class="badge bg-success">
+                            JavaScript
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-icon">
+                        <i class="bi bi-laptop"></i>
+                    </div>
+
+                    <div class="project-content">
+
+                        <h4>Personal Portfolio</h4>
+
+                        <p>
+                            A personal website showcasing my
+                            introduction, skills, education,
+                            and development projects.
+                        </p>
+
+                        <span class="badge bg-success">
+                            HTML
+                        </span>
+
+                        <span class="badge bg-success">
+                            CSS
+                        </span>
+
+                        <span class="badge bg-success">
+                            Bootstrap
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section id="education" style="background:#0b1c13;">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            My <span>Education</span>
+        </h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="education-box">
+
+                    <i class="bi bi-mortarboard-fill"
+                       style="font-size:35px;color:#00e676;">
+                    </i>
+
+                    <h4 class="mt-3">
+                        Undergraduate Student
+                    </h4>
+
+                    <p class="text-secondary">
+                        Currently pursuing my college education.
+                    </p>
+
+                    <p class="mb-0">
+                        Interested in programming,
+                        software development, and technology.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Contact <span>Me</span>
+        </h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="contact-box">
+
+                    <h4 class="text-center mb-4">
+                        Let's Connect!
+                    </h4>
+
+                    <form id="contactForm">
+
+                        <div class="mb-3">
+                            <input type="text"
+                                   id="name"
+                                   class="form-control"
+                                   placeholder="Your Name"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <input type="email"
+                                   id="email"
+                                   class="form-control"
+                                   placeholder="Your Email"
+                                   required>
+                        </div>
+
+                        <div class="mb-3">
+                            <textarea id="message"
+                                      class="form-control"
+                                      rows="5"
+                                      placeholder="Your Message"
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="btn btn-green w-100">
+                            Send Message
+                            <i class="bi bi-send-fill"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p class="mb-0">
+        Designed & Developed by
+        <span>Madhu Vardhan</span>
+    </p>
+
+    <p class="mt-2 mb-0">
+        © <span id="year"></span> All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    // Automatically display current year
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+
+    // Contact form opens the user's email application
+
+    document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name =
+                document.getElementById("name").value;
+
+            const email =
+                document.getElementById("email").value;
+
+            const message =
+                document.getElementById("message").value;
+
+            const recipient = "your-email@example.com";
+
+            const subject = encodeURIComponent(
+                "Portfolio Contact from " + name
+            );
+
+            const body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\nMessage: " + message
+            );
+
+            window.location.href =
+                "mailto:" + recipient +
+                "?subject=" + subject +
+                "&body=" + body;
+
+        });
+
+</script>
+
+</body>
+</html>
