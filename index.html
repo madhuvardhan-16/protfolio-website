@@ -4,6 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07130e">
+    <meta name="description" content="Madhu Vardhan's portfolio — software development, web projects, skills, and education.">
 
     <title>Madhu Vardhan | Portfolio</title>
 
@@ -297,6 +299,233 @@
             section {
                 padding: 65px 0;
             }
+
+        }
+
+        :root {
+            --green: #b8f36b;
+            --light-green: #d3ff9b;
+            --dark: #07130e;
+            --card: #10231a;
+            --muted: #b5c9bd;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 88px;
+        }
+
+        body {
+            color: #f4f8f5;
+            line-height: 1.7;
+        }
+
+        .navbar {
+            padding: 14px 0;
+            border-bottom: 1px solid #ffffff12;
+            background: rgba(7, 19, 14, .88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        .navbar-brand {
+            letter-spacing: -.04em;
+        }
+
+        .nav-link {
+            padding: 9px 12px !important;
+            border-radius: 999px;
+            font-size: .92rem;
+        }
+
+        .nav-link:hover,
+        .nav-link:focus-visible {
+            background: #ffffff0d;
+        }
+
+        .hero {
+            min-height: 92vh;
+            background:
+                radial-gradient(ellipse at 82% 28%, #14532d 0%, transparent 36%),
+                radial-gradient(ellipse at 0% 100%, #10291b 0%, transparent 45%),
+                var(--dark);
+        }
+
+        .hero h1 {
+            max-width: 740px;
+            font-size: clamp(2.8rem, 6vw, 5rem);
+            letter-spacing: -.065em;
+            line-height: 1.06;
+        }
+
+        .hero h3 {
+            color: #e2eee6;
+            font-weight: 500;
+            letter-spacing: -.025em;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 1.05rem;
+        }
+
+        .hero-image {
+            width: min(320px, 72vw);
+            height: min(320px, 72vw);
+            border: 1px solid #b8f36b88;
+            background:
+                radial-gradient(circle at 35% 25%, #b8f36b, transparent 38%),
+                linear-gradient(145deg, #1d5635, #0b2014 72%);
+            box-shadow: 0 28px 90px #00e67622, inset 0 0 38px #ffffff12;
+        }
+
+        .hero-image i {
+            color: #f4f8f5;
+            filter: drop-shadow(0 8px 18px #07130e88);
+        }
+
+        .btn-green {
+            background: var(--green);
+            color: #102016;
+            transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+        }
+
+        .btn-green:hover {
+            background: var(--light-green);
+            box-shadow: 0 10px 28px #b8f36b2b;
+            color: #102016;
+        }
+
+        .social-icons a {
+            display: inline-grid;
+            width: 42px;
+            height: 42px;
+            margin-right: 10px;
+            place-items: center;
+            border: 1px solid #b8f36b44;
+            border-radius: 50%;
+            font-size: 19px;
+            text-decoration: none;
+            transition: background .2s ease, transform .2s ease;
+        }
+
+        .social-icons a:hover {
+            transform: translateY(-3px);
+            background: #b8f36b18;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            margin-bottom: 52px;
+            font-size: clamp(2rem, 4vw, 2.7rem);
+            letter-spacing: -.045em;
+        }
+
+        .about-box,
+        .education-box,
+        .contact-box {
+            border: 1px solid #ffffff12;
+            border-radius: 18px;
+            background: linear-gradient(145deg, #12271c, #0d1d14);
+            box-shadow: 0 20px 60px #0000001c;
+        }
+
+        .about-box {
+            border-left: 3px solid var(--green);
+        }
+
+        .skill-card,
+        .project-card {
+            border: 1px solid #ffffff12;
+            background: linear-gradient(145deg, #12271c, #0e2016);
+            transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+        }
+
+        .skill-card:hover,
+        .project-card:hover {
+            transform: translateY(-6px);
+            border-color: #b8f36b77;
+            box-shadow: 0 18px 42px #00000030;
+        }
+
+        .skill-card i {
+            color: var(--green);
+        }
+
+        .skill-card p,
+        .project-content p {
+            color: var(--muted) !important;
+        }
+
+        .project-icon {
+            background:
+                radial-gradient(circle at 80% 10%, #ffffff30, transparent 35%),
+                linear-gradient(135deg, #2b7546, #143721);
+        }
+
+        #projects .row > .col-md-6:nth-child(2) .project-icon {
+            background: linear-gradient(135deg, #547546, #203b27);
+        }
+
+        #projects .row > .col-md-6:nth-child(3) .project-icon {
+            background: linear-gradient(135deg, #376855, #173b2b);
+        }
+
+        .education-box {
+            border-left: 3px solid var(--green);
+        }
+
+        .form-control {
+            border-radius: 10px;
+        }
+
+        .form-control:focus {
+            border-color: var(--green);
+            box-shadow: 0 0 0 .2rem #b8f36b25;
+        }
+
+        .btn-outline-success {
+            --bs-btn-color: var(--green);
+            --bs-btn-border-color: #b8f36b88;
+            --bs-btn-hover-bg: var(--green);
+            --bs-btn-hover-border-color: var(--green);
+            --bs-btn-hover-color: #102016;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 2px solid var(--green);
+            outline-offset: 3px;
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                min-height: auto;
+                padding-top: 135px;
+            }
+
+            .hero-image {
+                margin-top: 38px;
+            }
+
+            section {
+                padding: 72px 0;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+                animation-duration: .01ms !important;
+            }
         }
 
     </style>
@@ -306,7 +535,7 @@
 
 <!-- NAVBAR -->
 
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Main navigation">
     <div class="container">
 
         <a class="navbar-brand" href="#home">
@@ -315,7 +544,10 @@
 
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse"
-                data-bs-target="#navbarMenu">
+                data-bs-target="#navbarMenu"
+                aria-controls="navbarMenu"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
@@ -398,16 +630,16 @@
 
                 <div class="social-icons mt-4">
 
-                    <a href="https://github.com/" target="_blank">
-                        <i class="bi bi-github"></i>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="bi bi-github" aria-hidden="true"></i>
                     </a>
 
-                    <a href="https://linkedin.com/" target="_blank">
-                        <i class="bi bi-linkedin"></i>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="bi bi-linkedin" aria-hidden="true"></i>
                     </a>
 
-                    <a href="mailto:your-email@example.com">
-                        <i class="bi bi-envelope-fill"></i>
+                    <a href="mailto:your-email@example.com" aria-label="Email Madhu Vardhan">
+                        <i class="bi bi-envelope-fill" aria-hidden="true"></i>
                     </a>
 
                 </div>
@@ -753,23 +985,29 @@
                     <form id="contactForm">
 
                         <div class="mb-3">
+                            <label class="visually-hidden" for="name">Your Name</label>
                             <input type="text"
                                    id="name"
+                                   name="name"
                                    class="form-control"
                                    placeholder="Your Name"
                                    required>
                         </div>
 
                         <div class="mb-3">
+                            <label class="visually-hidden" for="email">Your Email</label>
                             <input type="email"
                                    id="email"
+                                   name="email"
                                    class="form-control"
                                    placeholder="Your Email"
                                    required>
                         </div>
 
                         <div class="mb-3">
+                            <label class="visually-hidden" for="message">Your Message</label>
                             <textarea id="message"
+                                      name="message"
                                       class="form-control"
                                       rows="5"
                                       placeholder="Your Message"
